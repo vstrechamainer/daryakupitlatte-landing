@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://vstrechamainer.github.io/daryakupitlatte-landing/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="theme-color" content="#14233d">
+<meta name="theme-color" content="#ffffff">
 <style>
 @font-face{font-family:Manrope;src:url(data:font/woff2;base64,@@FONT@@) format("woff2");font-weight:200 800;font-display:swap}
 /* Ритм страницы: --gap между разделами, --head от заголовка до содержимого, --pad внутри карточек */
@@ -40,12 +40,6 @@ main{display:grid;gap:var(--gap);padding-top:16px}
 .btn:hover{background:var(--press)}.btn svg{flex:none}
 .todo{display:inline-block;padding:0 6px;border:1px dashed #8791a1;border-radius:6px;color:var(--soft);background:#fff;font-size:14px;font-weight:600;line-height:22px}
 
-.strip{background:var(--deep);color:#fff;font-size:14px}
-.strip .wrap{display:flex;justify-content:flex-end;gap:24px}
-.strip a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none}
-.strip a:hover{text-decoration:underline}
-.strip :focus-visible{outline-color:#fff;outline-offset:-3px}
-.strip .todo{line-height:18px;font-size:13px}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
 .logo{font-weight:800;font-size:19px;letter-spacing:-.02em;line-height:1.15}
 .bar .btn{border-radius:14px;gap:0;white-space:pre;min-height:44px;padding:8px 18px;font-size:15px}
@@ -191,15 +185,10 @@ footer dt{font-size:13px;margin-bottom:2px}footer dd{color:var(--ink);font-weigh
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="chat" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm-4 9a1.4 1.4 0 1 1 0 2.8A1.4 1.4 0 0 1 8 11Zm4 0a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8Zm4 0a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8Z"/></symbol>
-<symbol id="plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 3.2 2.7 10.6c-.9.4-.9 1.6.1 1.9l4.7 1.5 1.8 5.6c.2.8 1.2 1 1.8.4l2.6-2.5 4.7 3.5c.6.4 1.5.1 1.6-.7L22.900 4.300c.2-.8-.6-1.400-1.300-1.100ZM9.900 15.100l-.4 2.900-1.200-4.200 9.300-6.200-7.700 7.500Z"/></symbol>
 <symbol id="tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m4 12.500 5.500 5.500L20 6.500"/></symbol>
 </svg>
 
 <header>
- <div class="strip"><div class="wrap">
-  <a data-wa="strip" href="https://wa.me/"><svg width="18" height="18" aria-hidden="true"><use href="#chat"/></svg>WhatsApp</a>
-  <a data-tg><svg width="18" height="18" aria-hidden="true"><use href="#plane"/></svg>Telegram <span data-tg-todo class="todo">[уточнить]</span></a>
- </div></div>
  <div class="bar"><div class="wrap">
   <div class="logo" data-f="company" data-name="название компании"></div>
   <a class="btn" data-wa="header" href="https://wa.me/">Написать<span class="full"> в WhatsApp</span></a>
@@ -362,11 +351,6 @@ for (const el of all('[data-f]')) {
     const row = el.closest('[data-row]');
     if (row) row.hidden = true;
   }
-}
-for (const a of all('[data-tg]')) {
-  if (SITE.telegram) { a.href = 'https://t.me/' + SITE.telegram; a.target = '_blank'; a.rel = 'noopener'; }
-  a.querySelector('[data-tg-todo]').hidden = !!SITE.telegram;
-  a.hidden = !SITE.telegram && !SITE.draft;
 }
 document.getElementById('draft').hidden = !SITE.draft;
 if (SITE.draft) {
