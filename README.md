@@ -37,3 +37,9 @@ cd src && python3 build.py
 - [ ] Номера счётчиков аналитики
 - [ ] Свой домен: заменить адрес GitHub Pages в `og:url` и `og:image`
 - [ ] `draft: false`, чтобы скрыть пометки черновика
+
+## Эскиз с тигром
+
+Папка `tiger/` — отдельный сайт в технике бумажной вырезки: https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/
+
+Собирается командой `cd tiger/src && python3 build.py` (нужен пакет `shapely`). Фигуры рисует `art.py`, расстановка — в `build.py`, тексты и стили — в `page.html`. Шрифт Dela Gothic One, лицензия OFL. Кнопка пока никуда не ведёт, индексация закрыта.
