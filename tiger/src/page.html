@@ -84,7 +84,12 @@ input{width:100%;border:0;background:none;color:inherit;font:inherit;letter-spac
 .know{padding-top:clamp(12px,2vw,30px)!important}
 .know li{display:grid;grid-template-columns:1fr 36%;align-items:center;gap:clamp(18px,6vw,100px);margin-top:clamp(40px,5vw,80px);font:400 clamp(19px,3vw,44px)/1.18 Dela,"Arial Black",sans-serif;letter-spacing:-.04em}
 .know li:nth-child(2){grid-template-columns:36% 1fr}.know li:nth-child(2) svg{order:-1}.know li svg{width:100%}
-.how{padding-bottom:0!important}
+.answer{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,80px);align-items:end;padding-bottom:0!important}
+.answer>div{padding-bottom:var(--gap)}.answer dl{margin-top:clamp(30px,3.6vw,56px);display:grid;gap:clamp(22px,2.5vw,38px)}
+.answer dt{font-size:clamp(16px,1.35vw,19px);margin-bottom:6px}
+.answer dd{font:400 clamp(20px,2.3vw,34px)/1.18 Dela,"Arial Black",sans-serif;letter-spacing:-.04em;text-wrap:balance}
+.hi{width:100%}
+.how{padding-bottom:0!important;margin-top:-2.1vw!important}
 .how ol{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px);margin-top:clamp(36px,4.5vw,72px)}
 .how li{display:grid;grid-template-rows:clamp(130px,15vw,220px) auto;gap:22px;font-size:clamp(17px,1.45vw,21px);line-height:1.35}
 .how li>svg{height:100%;width:100%;max-width:240px}.how li>svg{justify-self:start}
@@ -114,7 +119,7 @@ footer dl{display:flex;flex-wrap:wrap;gap:12px 48px}footer dt{opacity:.75}footer
  .box{grid-template-columns:1fr}.box .btn{width:100%}
  .how ol{grid-template-columns:1fr;gap:30px}.how li{grid-template-columns:clamp(84px,24vw,150px) 1fr;grid-template-rows:none;gap:20px;align-items:center}.how li>svg{height:auto;max-height:150px;justify-self:center}
  .how li b{margin-bottom:6px}
- .offer,.prices,.end{grid-template-columns:1fr}.offer>div{padding-bottom:0;order:-1}.stand{max-width:460px;justify-self:center}
+ .offer,.prices,.end,.answer{grid-template-columns:1fr}.answer>div{padding-bottom:0}.hi{width:min(72%,400px);justify-self:center}.offer>div{padding-bottom:0;order:-1}.stand{max-width:460px;justify-self:center}
  .prices{gap:36px}.notes{display:none}
  .end>div{padding-bottom:16px}.poster{width:calc(100% + var(--edge)*2);margin-left:calc(var(--edge)*-1);min-height:0;height:auto;aspect-ratio:760/600;overflow:visible}
 }
@@ -167,6 +172,17 @@ footer dl{display:flex;flex-wrap:wrap;gap:12px 48px}footer dt{opacity:.75}footer
 <li><span>Нашли хорошую фабрику, но&nbsp;она продаёт только внутри Китая</span>@@A_FACTORY@@</li>
 <li><span>Хотите перейти на белую закупку, но&nbsp;не&nbsp;знаете, сколько это будет стоить</span>@@A_COST@@</li>
 </ul>
+</section>
+<section class="answer pink cut">
+<div>
+<h2>Мы&nbsp;— ваше решение</h2>
+<dl>
+<div><dt>На товар нет документов</dt><dd>Оформим закупку с&nbsp;документами</dd></div>
+<div><dt>Фабрика продаёт только внутри Китая</dt><dd>Оплатим ей через нашу компанию в&nbsp;Китае</dd></div>
+<div><dt>Непонятно, сколько это будет стоить</dt><dd>Посчитаем до&nbsp;договора: комиссию&nbsp;3%, пошлины и&nbsp;НДС</dd></div>
+</dl>
+</div>
+@@HEAD@@
 </section>
 <section class="how yel cut">
 <h2>Как это работает</h2>
