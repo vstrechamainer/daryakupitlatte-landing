@@ -42,8 +42,10 @@ cd src && python3 build.py
 
 Папка `tiger/`, стиль — бумажная вырезка:
 
-- [Хедер «Работай правильно»](https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/) — `tiger/index.html`
+- [Лендинг «Работай правильно»](https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/) — `tiger/index.html`
 - [Айдентика](https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/identity/) — логотип, маскот, цвета, шрифты, фактуры, правила; предметы в SVG лежат в `tiger/identity/svg/`
 - [Постер](https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/poster/) — первый вариант хедера, ключевая иллюстрация
 
-Сборка: `cd tiger/src && python3 build.py` (нужен пакет `shapely`). Фигуры и фактуры рисует `art.py`, композиции собирает `scene.py`, тексты и стили — в `page.html`, `identity.html` и `poster.html`. Шрифт Dela Gothic One, лицензия OFL. Кнопка «Написать» пока никуда не ведёт, индексация закрыта.
+Сборка: `cd tiger/src && python3 build.py` (нужен пакет `shapely`). Фигуры и фактуры рисует `art.py`, композиции собирает `scene.py`, тексты и стили — в `page.html`, `identity.html` и `poster.html`. Шрифт Dela Gothic One, лицензия OFL. Предметы для блоков рисует `props.py`.
+
+Номер WhatsApp, Telegram, БИН, адрес и срок оплаты задаются в объекте `SITE` в `tiger/src/page.html`; пустые поля на странице скрыты. Номер сейчас временный, индексация закрыта (`meta robots`).
