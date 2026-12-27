@@ -21,7 +21,9 @@ cd src && python3 build.py
 
 ## Публикация
 
-На хостинг загружаются `index.html` и `og.png`.
+Сайт открывается через GitHub Pages из ветки `main`: https://vstrechamainer.github.io/daryakupitlatte-landing/
+
+Для другого хостинга нужны только `index.html` и `og.png`.
 
 ## Перед запуском
 
@@ -33,5 +35,5 @@ cd src && python3 build.py
 - [ ] Название компании в Китае
 - [ ] Срок оплаты фабрике
 - [ ] Номера счётчиков аналитики
-- [ ] Домен вместо `ВАШ-ДОМЕН` в OG-тегах
+- [ ] Свой домен: заменить адрес GitHub Pages в `og:url` и `og:image`
 - [ ] `draft: false`, чтобы скрыть пометки черновика
