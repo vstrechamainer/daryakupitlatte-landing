@@ -5,9 +5,8 @@ def page(src,out,**kw):
     h=rd(src)
     for a,b in {**FONTS,**{f'@@{k}@@':v for k,v in kw.items()}}.items(): h=h.replace(a,b)
     os.makedirs(os.path.dirname(out),exist_ok=True);open(out,'w',encoding='utf-8').write(h);print(out,len(h)//1024,'KB')
-def bank(q): return '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>'+''.join(f'<g id="{k}">{v}</g>' for k,v in q.items())+'</defs></svg>'
 page('poster.html','../poster/index.html',DEFS=defs,DESK=''.join(desk),MOB=''.join(mob),SQ=''.join(sq),TIGER=tg)
-page('page.html','../index.html',DEFS=bank({**FANS,**{k:S[k] for k in('coinYel','notePink','coinPink')}}),ARCS=arcs(),RIG=rig,FACE=face)
+page('page.html','../index.html',RIG=rig,FACE=face)
 A={'tiger':svg('0 0 740 596',cat()),'tiger-face':svg('362 66 360 350',T['head']),'tiger-truck':rig.replace('<svg class="rig"','<svg xmlns="http://www.w3.org/2000/svg"'),
  'truck-yellow':svg('-10 -310 745 315',S['truckA']),'truck-blue':svg('-10 -310 695 315',S['truckB']),'box-red':svg('-8 -66 376 284',S['boxRed']),'box-blue':svg('-8 -56 322 244',S['boxBlue']),'box-yellow':svg('-8 -76 450 336',S['boxYel']),
  'coin-blue':svg('-202 -202 404 404',S['coinBlue']),'coin-pink':svg('-182 -182 364 364',S['coinPink']),'coin-yellow':svg('-162 -162 324 324',S['coinYel']),

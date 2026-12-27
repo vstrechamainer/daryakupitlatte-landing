@@ -21,28 +21,7 @@ T=tiger()
 defs='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>'+''.join(f'<g id="{k}">{v}</g>' for k,v in S.items())+'</defs></svg>'
 tg='<svg class="tiger" viewBox="0 0 740 596" role="img" aria-label="Тигр-курьер с посылками на спине">'+f'<g class="tail">{T["tail"]}</g>{T["far"]}<g class="load">{T["load"]}</g>{T["body"]}<g class="head">{T["head"]}</g></svg>'
 
-# --- хедер: встречные дуги, крап густеет к краю
-def fan(r):
-    o=[];n=int(r*r/270)
-    for _ in range(n):
-        x=r*R.random()**.42*.99;y=R.uniform(-1,1)*math.sqrt(r*r-x*x)*.99;a=R.choice((1.3,1.8,2.4,3.4))*(.6+.7*x/r)
-        k=R.choice((3,4,4,5));t0=R.random()*6;q=[(x+a*R.uniform(.8,1.7)*math.cos(t0+t*6.283/k),y+a*math.sin(t0+t*6.283/k)) for t in range(k)]
-        p=[(round(u*2)/2,round(v*2)/2) for u,v in q];s=f'M{p[0][0]:g} {p[0][1]:g}'
-        for (u0,v0),(u,v) in zip(p,p[1:]): s+=f'l{u-u0:g} {v-v0:g}'
-        o.append(s+'z')
-    A1=[math.radians(-78+156*i/90) for i in range(91)]
-    rim=Polygon([(r*math.cos(t),r*math.sin(t)) for t in A1]+[((r-max(0,math.cos(t))**1.5*r*.042*R.uniform(.5,1.4)-.6)*math.cos(t),(r-max(0,math.cos(t))**1.5*r*.042*R.uniform(.5,1.4)-.6)*math.sin(t)) for t in A1[::-1]]).buffer(0)
-    return f'<path d="{"".join(o)}{d(rim)}"/>'
-FANS={f'fan{i}':fan(r) for i,r in enumerate((176,264,352,440))}
-def arcs():
-    o=''
-    for side in 'lr':
-        o+=f'<g class="{side}">'
-        for i,x in enumerate((240,328,416,504)):
-            t=f'translate({x} 450)' if side=='l' else f'translate({1600-x} 450) scale(-1 1)'
-            o+=f'<g transform="{t}"><g class="wave w{i}"><use href="#fan{i}"/></g></g>'
-        o+='</g>'
-    return o
+# --- хедер: тигр на фуре
 rig_truck=truck('yellow','red',sp)
 rig_load=f'<g transform="translate(196 170)">{parcel(150,104,44,"red","pink","pink",BG,False)}</g><g transform="translate(236 78) rotate(-4)">{parcel(104,78,32,"blue","navy","blue",BG,False)}</g>'
 def cat(load=None): return f'<g class="tail">{T["tail"]}</g>{T["far"]}<g class="load">{load or T["load"]}</g>{T["body"]}<g class="head">{T["head"]}</g>'
