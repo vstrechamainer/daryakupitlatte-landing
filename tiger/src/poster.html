@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Постер с тигром</title>
+<meta name="claude:search" content="Первый экран сайта в технике бумажной вырезки: тигр-курьер с посылками стоит на названии, вокруг фуры, посылки и юани. Эскиз хедера, маскот, иллюстрация в стиле линогравюры, синий, жёлтый, розовый и красный на кремовом.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="DaryaKupitLatte">
+<meta property="og:description" content="Оплатим фабрике через нашу компанию в Китае и оформим закупку с документами">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/poster/">
+<meta property="og:image" content="https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/poster/og.png">
+<meta name="theme-color" content="#f3efe1">
+<style>
+@font-face{font-family:Dela;src:url(data:font/woff2;base64,@@LATIN@@) format("woff2")}
+@font-face{font-family:Dela;src:url(data:font/woff2;base64,@@CYR@@) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Manrope;src:url(data:font/woff2;base64,@@TEXT@@) format("woff2");font-weight:200 800}
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:#f3efe1;color:#141210;font:600 18px/1.45 Manrope,system-ui,sans-serif;overflow-x:clip}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:max(100svh,660px);display:grid;place-content:center;justify-items:center;padding:24px 16px;text-align:center}
+.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.mob,.sq{display:none}
+.tiger{display:block;width:min(660px,55svh);height:auto;margin-bottom:-4px;overflow:visible}
+h1{margin:-.11em 0 0;font:400 clamp(30px,6vw,112px)/1 Dela,"Arial Black",sans-serif;letter-spacing:-.045em}
+p{margin:18px 0 22px;max-width:25em;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;min-height:58px;padding:0 34px;background:#141210;color:#f3efe1;font:400 19px/1 Dela,"Arial Black",sans-serif;text-decoration:none;clip-path:polygon(1.500% 6%,99% 0,100% 93%,2% 100%)}
+.btn:hover{background:#0a3fae}
+.btn:focus-visible{outline:4px solid #f3efe1;outline-offset:-8px}
+/* Движение рывками, как в покадровой анимации из бумаги */
+.bob,.spin,.drive,.tail,.head,.load,.blink{transform-box:fill-box;transform-origin:50% 50%}
+.bob{animation:bob 2.4s steps(1) infinite}.b2{animation-duration:3s;animation-delay:-1s}.b3{animation-duration:2.7s;animation-delay:-.5s}
+.spin{animation:spin 3.2s steps(1) infinite}.s2{animation-delay:-1.4s}
+.drive{animation:drive 1.2s steps(1) infinite}.d2{animation-delay:-.5s}
+.tail{transform-origin:100% 100%;animation:tail 1.6s steps(1) infinite}
+.head{transform-origin:50% 90%;animation:head 3.2s steps(1) infinite}
+.load{transform-origin:50% 100%;animation:head 2.4s steps(1) -.8s infinite reverse}
+.blink{animation:blink 4.6s steps(1) infinite}
+@keyframes bob{0%{transform:none}33%{transform:translateY(-6px) rotate(1.2deg)}66%{transform:translateY(3px) rotate(-1deg)}}
+@keyframes spin{0%{transform:none}25%{transform:rotate(5deg)}50%{transform:rotate(9deg)}75%{transform:rotate(4deg)}}
+@keyframes drive{0%{transform:none}50%{transform:translate(5px,-5px)}}
+@keyframes tail{0%{transform:none}25%{transform:rotate(5deg)}50%{transform:rotate(9deg)}75%{transform:rotate(4deg)}}
+@keyframes head{0%{transform:none}50%{transform:rotate(-2deg)}75%{transform:rotate(1deg)}}
+@keyframes blink{0%{transform:none}94%{transform:scaleY(.08)}98%{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media(max-aspect-ratio:13/10){.desk{display:none}.sq{display:block}.tiger{width:min(56vw,44svh)}h1{font-size:clamp(30px,8.4vw,112px)}}
+@media(max-aspect-ratio:5/8){.sq{display:none}.mob{display:block}.tiger{width:min(82vw,44svh)}h1{font-size:clamp(30px,10vw,84px)}p{font-size:17px}}
+</style>
+</head>
+<body>
+@@DEFS@@
+<header class="hero">
+<svg class="bg desk" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">@@DESK@@</svg>
+<svg class="bg sq" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">@@SQ@@</svg>
+<svg class="bg mob" viewBox="0 0 800 1600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">@@MOB@@</svg>
+@@TIGER@@
+<h1>DaryaKupitLatte</h1>
+<p>Оплатим фабрике через нашу компанию в&nbsp;Китае и&nbsp;оформим закупку с&nbsp;документами</p>
+<a class="btn" href="#">Написать</a>
+</header>
+</body>
+</html>

@@ -38,8 +38,12 @@ cd src && python3 build.py
 - [ ] Свой домен: заменить адрес GitHub Pages в `og:url` и `og:image`
 - [ ] `draft: false`, чтобы скрыть пометки черновика
 
-## Эскиз с тигром
+## Сайт с тигром
 
-Папка `tiger/` — отдельный сайт в технике бумажной вырезки: https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/
+Папка `tiger/`, стиль — бумажная вырезка:
 
-Собирается командой `cd tiger/src && python3 build.py` (нужен пакет `shapely`). Фигуры рисует `art.py`, расстановка — в `build.py`, тексты и стили — в `page.html`. Шрифт Dela Gothic One, лицензия OFL. Кнопка пока никуда не ведёт, индексация закрыта.
+- [Хедер «Работай правильно»](https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/) — `tiger/index.html`
+- [Айдентика](https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/identity/) — логотип, маскот, цвета, шрифты, фактуры, правила; предметы в SVG лежат в `tiger/identity/svg/`
+- [Постер](https://vstrechamainer.github.io/daryakupitlatte-landing/tiger/poster/) — первый вариант хедера, ключевая иллюстрация
+
+Сборка: `cd tiger/src && python3 build.py` (нужен пакет `shapely`). Фигуры и фактуры рисует `art.py`, композиции собирает `scene.py`, тексты и стили — в `page.html`, `identity.html` и `poster.html`. Шрифт Dela Gothic One, лицензия OFL. Кнопка «Написать» пока никуда не ведёт, индексация закрыта.
