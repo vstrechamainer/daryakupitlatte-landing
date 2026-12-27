@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Встреча: привет, давай встретимся</title>
+<meta name="claude:search" content="Лендинг городского сервиса «Встреча» на русском и казахском: тёмный фон, закатное свечение и знак с глазами, который при прокрутке следит за лентой событий, выбирает занятие и зовёт друзей. Два экрана про еду: друзья следят за ней глазами, потом бургер, пицца, кофе и скидки в 3D. В конце кнопка скачивания приложения.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Привет, давай встретимся">
+<meta property="og:description" content="Встреча: события города под твои интересы">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vstrechamainer.github.io/daryakupitlatte-landing/vstrecha/">
+<meta property="og:image" content="https://vstrechamainer.github.io/daryakupitlatte-landing/vstrecha/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@@FONTS@@
+:root{color-scheme:dark;--ink:#111011;--bg:#111011;--lamp:linear-gradient(100deg,#ff6b22,#ff9a86 32%,#fcc4f4 62%,#e0e0fe);--disp:MA,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#fff;font:500 18px/1.35 Onest,system-ui,sans-serif}
+button{font:inherit;color:inherit;background:none;border:0;padding:0 6px;min-height:44px;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:12px}
+.hero{position:relative;min-height:max(100svh,420px);display:grid;place-items:center;padding:90px clamp(20px,3vw,48px)}
+.bar{position:absolute;inset:0 0 auto;padding:clamp(14px,1.8vw,26px) clamp(20px,3vw,48px);display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:11px;font:600 25px/1 var(--disp);letter-spacing:-.04em}.logo svg{width:58px;height:31px;display:block}
+h1{margin:0;text-align:center;font:600 min(8vw,20svh)/1.04 var(--disp);letter-spacing:-.065em}
+h1{padding:.14em .06em;background:var(--lamp);-webkit-background-clip:text;background-clip:text;color:transparent}h1 span{display:block;white-space:nowrap}
+@media(max-aspect-ratio:1/1){h1{font-size:min(13.2vw,16svh)}h1 b{display:block;font-weight:inherit}}
+h1 b{font-weight:inherit}
+.about{height:600svh;position:relative}
+.pin{position:sticky;top:0;height:100svh;min-height:420px;overflow:hidden}
+.w,.cap,.say,.dot{position:absolute;left:0;top:0;margin:0;font-family:var(--disp);font-weight:600;letter-spacing:-.05em;white-space:nowrap;line-height:1}
+.w,.dot{will-change:transform}
+.w{width:100px;height:100px;margin:0;line-height:0}.w img,#thing img{width:100%;height:100%;display:block;object-fit:contain}
+.w img{animation:bob 5s ease-in-out infinite alternate}@keyframes bob{from{transform:translateY(-3%) rotate(-3deg)}to{transform:translateY(3%) rotate(3deg)}}
+#thing{position:absolute;left:0;top:0;width:100px;height:100px;will-change:transform}#thing img{position:absolute;inset:0;visibility:hidden}#thing img.on{visibility:visible}
+.cap,.say{width:100%;text-align:center;white-space:normal;letter-spacing:-.065em;line-height:1.06;font-size:min(6.4vw,14svh);padding:0 clamp(20px,3vw,48px)}
+.cap{top:50%;translate:0 -50%}.say{font-size:min(5vw,9.5svh)}
+.cap b{font-weight:inherit}.cap span,.say span{display:block}.say b{font-weight:inherit}
+.pin svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.dot{color:var(--ink)}#one{color:#fff}.say{color:#fff}
+.say i{background:var(--lamp);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.1em .05em .22em;margin:-.1em -.05em -.22em}
+.dusk{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(max(75vw,58svh) 46svh at 50% 108%,#ff6b22 0,#ff7a45 22%,#f58fb0b0 48%,#cdb8ff50 70%,transparent)}
+.halo{position:absolute;left:0;top:0;width:100px;height:100px;margin:-50px;border-radius:50%;pointer-events:none}
+#hb{background:radial-gradient(closest-side,#ff6b2280 74%,#ff6b222e 86%,transparent)}#ha{background:radial-gradient(closest-side,#d9d4ff66 74%,#c9b8ff24 86%,transparent)}.dot i,.say i{font-style:normal;display:inline-block}
+@media(max-aspect-ratio:1/1){.cap{font-size:min(12.4vw,12svh)}.say{font-size:min(9vw,7.4svh)}.say b{display:block}}
+@media(prefers-reduced-motion:reduce){.about{height:auto}.w img{animation:none}}
+.can{height:540svh;position:relative}
+.step{position:absolute;left:clamp(20px,7vw,140px);top:50%;width:50vw;margin:0;font:600 min(6.2vw,13svh)/1.04 var(--disp);letter-spacing:-.065em}
+.step.sw{font-size:min(9.6vw,18svh);line-height:.98}
+[lang=kk] #s1,[lang=kk] #s2{font-size:min(4.1vw,11svh)}[lang=kk] #s1,[lang=kk] #s2{width:9.4em}
+.sw span{background:var(--lamp);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sw span{display:block;width:max-content;padding:.04em .06em .2em;margin:0 -.06em -.16em;transform-origin:0 60%}
+.sw small{display:block;margin-top:.9em;font-size:max(20px,.27em);line-height:1.2;letter-spacing:-.04em;max-width:15em}
+.glow{position:absolute;left:0;top:0;width:100px;height:100px;margin:-50px;pointer-events:none;background:radial-gradient(closest-side at 72.1% 50%,#ff6b2280 74%,#ff6b222e 86%,transparent),radial-gradient(closest-side at 27.9% 50%,#d9d4ff66 74%,#c9b8ff24 86%,transparent)}
+.deck{position:absolute;inset:0;overflow:hidden}
+.card{position:absolute;left:0;top:0;width:190px;height:250px;margin:-125px -95px;border-radius:34px;visibility:hidden;will-change:transform;color:#fff;text-align:center;font:600 36px/1 var(--disp);letter-spacing:-.06em;padding-top:26px;white-space:nowrap}
+.pill{position:absolute;left:0;top:0;padding:.5em .85em .62em;border-radius:99px;font:600 25px/1 var(--disp);letter-spacing:-.05em;white-space:nowrap;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80;background:#111011;opacity:0;will-change:transform;overflow:hidden}
+.pill::before{content:"";position:absolute;inset:0;background:var(--lamp);opacity:var(--on,0)}.pill span{position:relative}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4.8s infinite}@keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}
+@media(prefers-reduced-motion:reduce){.eye{animation:none}}
+@media(max-aspect-ratio:1/1){.deck{top:36%;-webkit-mask:linear-gradient(transparent,#000 14%);mask:linear-gradient(transparent,#000 14%)}.step{left:0;width:100%;top:0;text-align:center;padding:0 20px;font-size:min(10.6vw,7.4svh)}[lang=kk] #s1,[lang=kk] #s2{font-size:min(8.8vw,6.6svh);width:100%}.step.sw{font-size:min(13.5vw,7.6svh)}.sw span{margin-inline:auto;transform-origin:50% 60%}.sw small{margin:.9em auto 0;font-size:clamp(17px,.36em,30px)}}
+/* Еда и скидки */
+.pin.hold{position:fixed;inset:0;z-index:4;background:var(--bg)}
+.eat{height:360svh;position:relative}
+/* Две сцены: a — подводка, друзья смотрят на еду; b — еда разлетелась по местам, пришли скидки */
+.lead{position:absolute;left:0;right:0;top:21%;translate:0 -50%;margin:0;padding:0 20px;text-align:center;font:600 min(5vw,10svh)/1.06 var(--disp);letter-spacing:-.065em}.lead span{display:block}.lead b{font-weight:inherit}
+#peep{position:absolute;inset:auto 0 -1.8vw;display:flex;justify-content:center;gap:2.4vw}#peep svg{position:static;height:auto;aspect-ratio:412/204;width:min(16.5vw,30svh);overflow:visible;flex:none;transition:transform .9s cubic-bezier(.3,1.3,.5,1);transition-delay:var(--d)}
+#peep g>g{animation:gaze 5s ease-in-out infinite alternate}@keyframes gaze{0%,12%{transform:translate(-22px,-25px)}50%{transform:translate(0,-31px)}88%,100%{transform:translate(22px,-25px)}}
+.yum{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px}
+.yum h2{margin:0;font:600 min(4.9vw,11svh)/1.04 var(--disp);letter-spacing:-.065em}.yum h2 span{display:block}.yum h2 span:last-child{background:var(--lamp);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .08em .2em;margin-bottom:-.1em}
+.yum p{margin:1.1em 0 0;font-size:clamp(19px,min(2vw,3.6svh),32px);line-height:1.3;max-width:19em;text-wrap:balance}
+#food div{--X:var(--x);--Y:var(--y);--S:var(--s);--AX:var(--ax);--AY:var(--ay);--K:.62;position:absolute;left:calc(var(--X)*1%);top:calc(var(--Y)*1%);width:calc(var(--S)*min(21vw,36svh));aspect-ratio:1;translate:-50% -50%;transition:transform 1.5s cubic-bezier(.45,.05,.2,1.04),opacity .5s;transition-delay:var(--d)}
+#food img{width:100%;height:100%;display:block;object-fit:contain;animation:bob 5s ease-in-out infinite alternate}
+.yum h2,.yum p,.lead{transition:opacity .5s,translate .7s}.eat[data-s=a] .lead{transition-delay:.15s}.eat[data-s=b] .yum h2{transition-delay:.7s}.eat[data-s=b] .yum p{transition-delay:1.1s}
+.eat:not([data-s=b]) .yum>*{opacity:0;translate:0 30px}.eat:not([data-s=a]) .lead{opacity:0;translate:0 calc(-50% + 30px)}.eat[data-s=b] .lead{translate:0 calc(-50% - 40px)}
+.eat:not([data-s=a]) #peep svg{transform:translateY(130%)}
+.eat[data-s=a] #food div{transform:translate(calc((var(--AX) - var(--X))*1vw),calc((var(--AY) - var(--Y))*1svh)) scale(calc(var(--K)/var(--S)))}
+.eat[data-s=''] #food div{transform:var(--from);opacity:0}.eat #food .off{transition-duration:.9s,.4s}.eat:not([data-s=b]) #food .off{transform:translate(0,-12svh) scale(.2) rotate(-60deg);opacity:0;transition-delay:0s}
+@media(max-aspect-ratio:1/1){#food div{--X:var(--mx);--Y:var(--my);--S:var(--ms);--AX:var(--bx);--AY:var(--by);--K:.8;width:calc(var(--S)*min(40vw,21svh))}.lead{top:26%;font-size:min(10vw,6svh)}#peep{bottom:-3vw;gap:3vw}#peep svg{width:min(30vw,24svh)}#peep svg:first-child,#peep svg:last-child{display:none}.yum h2{font-size:min(9vw,6.6svh)}.yum p{font-size:clamp(18px,min(5vw,3svh),32px);max-width:16em}.cap{font-size:min(10.2vw,9svh)}[lang=kk] .cap{font-size:min(9vw,8svh)}.cap span{display:inline}.cap span:first-child b:first-child,.cap span:last-child b:last-child{display:block}}
+@media(min-aspect-ratio:1/1){[lang=kk] .cap{font-size:min(5.6vw,12svh)}}
+@media(prefers-reduced-motion:reduce){#food div,#food img,.yum>*,.lead,#peep svg,#peep g>g{transition:none!important;animation:none!important}}
+@media(max-width:350px){#note{min-height:2.8em}}.fin{overflow-anchor:none}
+@media(max-height:419px){#peep{bottom:calc(420px - 100svh - 1.8vw)}}
+/* Финал */
+.fin{position:relative;min-height:max(100svh,440px);display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(20px,5svh,56px) 20px clamp(20px,4svh,40px);overflow:hidden;background:radial-gradient(max(75vw,58svh) 44svh at 50% 110%,#ff6b22 0,#ff7a45 22%,#f58fb0b0 48%,#cdb8ff50 70%,transparent)}
+.mid{margin:auto;display:flex;flex-direction:column;align-items:center;padding-bottom:3svh}
+#bye{width:min(62vw,44svh,400px);display:block;overflow:visible}
+#look{transition:transform .25s ease-out}
+.fin h2{margin:.38em 0 .62em;font:600 min(7.4vw,12svh)/1.02 var(--disp);letter-spacing:-.065em}.fin h2 span{display:inline-block}
+.get{display:inline-block;border-radius:99px;background:#fff;color:#111011;text-decoration:none;font:600 clamp(19px,min(2vw,3.4svh),28px)/1 var(--disp);letter-spacing:-.045em;padding:1.05em 1.7em 1.15em;transition:scale .2s}
+.get:hover{scale:1.04}.get:active{scale:.97}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px}.get.alt{background:#11101199;color:#fff;box-shadow:inset 0 0 0 2px #ffffffb0}.get.alt:hover{box-shadow:inset 0 0 0 2px #fff}
+.fin a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.note{min-height:1.4em;margin:.9em 0 0;font-size:15px;line-height:1.4;color:#fff}
+@media(max-aspect-ratio:1/1){.fin h2{font-size:min(12.2vw,9svh);white-space:nowrap}[lang=kk] .fin h2{font-size:min(10.6vw,8svh)}.fin h2 span{display:block}.cta{flex-direction:column;align-items:center}.get.alt{padding:.85em 1.7em .95em}}
+@media(max-height:480px){.fin{padding-top:14px}#bye{width:34svh}.fin h2{margin:.25em 0 .4em}.note{margin-top:.3em}.mid{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){#look,.get{transition:none}}
+/* Меню */
+.logo,.menu a{color:inherit;text-decoration:none}.bar{z-index:5}.menu{display:flex;align-items:center;gap:clamp(4px,1vw,14px);font-weight:500}
+.menu a,.menu button{display:grid;place-items:center;min-height:44px;padding:0 14px;border-radius:99px}.menu a{box-shadow:inset 0 0 0 1.5px #ffffff70}.menu a:hover{box-shadow:inset 0 0 0 1.5px #fff}.menu a[aria-current]{background:#fff;color:#111011;box-shadow:none}
+.menu button span+span{display:none}[hidden]{display:none!important}
+@media(max-width:480px){.bar{padding-inline:16px}.logo{gap:8px;font-size:21px}.logo svg{width:46px;height:25px}.menu{font-size:16px}.menu a{padding:0 13px}.menu button{padding:0 8px}.menu button span{display:none}.menu button span+span{display:block}}
+@media(max-width:350px){.logo{font-size:18px;gap:6px}.logo svg{width:38px;height:20px}.menu{font-size:15px;gap:2px}.menu a{padding:0 11px}.spot{font-size:18px!important}.crowd svg{width:66px!important}}
+</style>
+</head>
+<body>
+<div class="dusk" id="dusk"></div>
+<nav class="bar"><a class="logo" id="logo" href="#home"><svg viewBox="0 0 114 60" aria-hidden="true"><path fill="currentColor" d="@@MARK@@"/><ellipse cx="38" cy="27" rx="5" ry="9" fill="var(--bg)"/><ellipse cx="76" cy="27" rx="5" ry="9" fill="var(--bg)"/></svg>встреча</a>
+<div class="menu"><button type="button" id="lang" lang="kk"><span></span><span></span></button></div></nav>
+<main id="home">
+<header class="hero">
+<h1 id="hi"><span>Привет,</span> <span><b>давай</b> <b>встретимся</b></span></h1>
+</header>
+<section class="about" id="about"><div class="pin" id="pin">
+<div class="halo" id="ha"></div><div class="halo" id="hb"></div>
+<div id="words" aria-hidden="true"></div>
+<p class="cap" id="cap"></p>
+<svg id="art" aria-hidden="true"><defs><linearGradient id="mix" gradientUnits="userSpaceOnUse"><stop stop-color="#e0e0fe"/><stop offset=".3" stop-color="#ecd2fd"/><stop offset=".55" stop-color="#ffb3cf"/><stop offset=".76" stop-color="#ff8a5c"/><stop offset="1" stop-color="#ff6b22"/></linearGradient></defs><g fill="url(#mix)"><circle id="ca"/><circle id="cb"/><path id="neck"/></g><g fill="#111011"><ellipse id="ea"/><ellipse id="eb"/></g></svg>
+<div id="thing" aria-hidden="true"></div>
+<span class="dot" id="you" aria-hidden="true"></span><span class="dot" id="one" aria-hidden="true"></span>
+<h2 class="say" id="say"></h2>
+</div></section>
+<section class="can" id="can"><div class="pin" id="pin2">
+<h2 class="step sw" id="s4"><span>свайп!</span> <span>свайп!</span> <span>свайп!</span><small id="tail"></small></h2>
+<h2 class="step" id="s1"></h2><h2 class="step" id="s2"></h2>
+<div aria-hidden="true"><div class="glow" id="glow"></div><div class="deck" id="deck"></div><svg id="cast"></svg><div id="pills"></div></div>
+</div></section>
+<section class="eat" id="eat" data-s=""><div class="pin" id="pin3">
+<div id="food" aria-hidden="true"></div>
+<div id="peep" aria-hidden="true"></div>
+<h2 class="lead" id="lead"></h2>
+<div class="yum"><h2 id="yum"></h2><p id="deal"></p></div>
+</div></section>
+<section class="fin" id="fin">
+<div class="mid"><svg id="bye" viewBox="-206 -102 412 204" aria-hidden="true"></svg>
+<h2 id="end"></h2>
+<div class="cta"><a class="get" id="get" href="#get"></a></div><p class="note" id="note" role="status"></p></div>
+</section>
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)');
+const T = {
+ ru:{ hi:['Привет,','давай','встретимся'], other:'Қазақша', cap:['В городе|столько','крутых|ивентов!'], lead:['С друзьями встретились,','а как же вкусно поесть?'], yum:['Собрали выгодные','и вкусные','гастропредложения'], deal:'для идеального завершения Встречи', you:'ты', say:'Встреча — это ты', end:['Ну что,','встретимся?'], get:'Скачать приложение', short:'Қаз', title:'Встреча: привет, давай встретимся', note:'Ссылка появится перед запуском', can:['События под\u00a0твои интересы','Зови друзей'], tail:'целая лента мероприятий на\u00a0твой вкус', w:['стендап','лепка','кино','настолки','йога','танцы','квиз','выставка','концерт'], and:'и\u00a0{}|сегодня', all:'и\u00a0одно событие|на\u00a0сегодня' },
+ kk:{ hi:['Сәлем,','кел','кездесейік'], other:'Русский', cap:['Қалада|қаншама','керемет|ивент бар!'], lead:['Достармен кездестік,','ал дәмді тамақ ше?'], yum:['Тиімді әрі дәмді','гастроұсыныстар'], deal:'Встречаны тамаша аяқтау үшін', you:'сен', say:'Встреча — бұл сен', end:['Қане,','кездесейік пе?'], get:'Қосымшаны жүктеу', short:'Рус', title:'Встреча: сәлем, кел кездесейік', note:'Сілтеме іске қосылар алдында пайда болады', can:['Қызығушылығыңа сай іс-\u2060шаралар','Достарыңды шақыр'], tail:'өз талғамыңа сай іс-\u2060шаралар лентасы', w:['стендап','мүсіндеу','кино','үстел ойыны','йога','би','квиз','көрме','концерт'], and:'және\u00a0бүгін|{}', all:'және бүгінге|бір\u00a0іс-шара' }
+};
+const IMG = @@IMGS@@;
+/* Место предмета на экране, %: широкий экран x y размер, узкий x y размер. Порядок как у слов */
+const P = [[13,24,1.2,21,12,1.15],[33,17,.9,27,30,1],[55,16,1.05,54,12,1.05],[76,84,1,77,90,.95],[50,87,1,23,89,1.05],[77,20,1.05,81,24,1],[25,83,.9,21,67,.95],[9,60,1.1,48,76,1],[90,53,1.6,82,71.5,1.4]];
+let lang = 'ru', now = 0, aP = 0, cP = 0, cV = 0;
+const SLOW = true, SCENE = [[0, .34, .1], [.26, .68, .068], [.55, 1, .08]];
+const pic = i => { const m = new Image(); m.src = IMG[i]; m.alt = ''; return m; };
+const words = P.map((_, i) => { const s = document.createElement('div'), m = pic(i); s.className = 'w'; m.style.animationDelay = -i * 1.3 + 's'; s.append(m); $('words').append(s); return s; });
+const things = P.map((_, i) => { const m = pic(i); $('thing').append(m); return m; });
+/* Еда и скидки: картинка, место x y размер на широком и узком экране, место x y в подводке на широком и узком, откуда влетает, задержка. Скидки приходят последними */
+[[9,15,27,1.2,24,14,1.15,18,61,20,53,-70,20,0],[10,85,26,1.15,80,15,1.1,82,61,80,53,70,20,.08],[11,13,76,1,20,84,1,34,53,33,68,-60,40,.16],[12,88,73,1.15,82,83,1.12,66,53,67,68,60,40,.24],[13,35,87,.85,50,92,.85,50,50,50,50,0,60,.32],[14,50,14,.85,54,27,.75,0,0,0,0,0,0,1.2],[15,67,82,.82,51,76.5,.8,0,0,0,0,0,0,1.4]].forEach(([i, x, y, s, mx, my, ms, ax, ay, bx, by, fx, fy, d], k) => { const e = document.createElement('div'), m = pic(i); if (k > 4) e.className = 'off'; e.style.cssText = `--x:${x};--y:${y};--s:${s};--mx:${mx};--my:${my};--ms:${ms};--ax:${ax};--ay:${ay};--bx:${bx};--by:${by};--from:translate(${fx}vw,${fy}svh) rotate(${k % 2 ? 90 : -90}deg) scale(.6);--d:${d}s`; m.style.animationDelay = -k * 1.3 + 's'; e.append(m); $('food').append(e); });
+/* Знак-герой. Единицы: 100 = радиус круга знака */
+const MARK = 'M-45.24-80.9A77 77 0 0 0 45.24-80.9A100 100 0 1 1 45.24 80.9A77 77 0 0 0-45.24 80.9A100 100 0 1 1-45.24-80.9Z';
+const being = (id, stops, host = $('cast')) => { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); g.innerHTML = `<defs><linearGradient id="${id}">${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient></defs><path d="${MARK}" fill="url(#${id})"/><g fill="#111011"><ellipse class="eye" cx="-73" cy="-11.500" rx="19" ry="34.600"/><ellipse class="eye" cx="73" cy="-11.500" rx="19" ry="34.600"/></g>`; const e = [...g.querySelectorAll('.eye')], d = -Math.random() * 4.8 + 's'; e.forEach(x => x.style.animationDelay = d); host.append(g); return { g, look:g.lastChild, e }; };
+/* Друзья: x y размер наклон */
+const PALS = [[-132,-52,.47,-9],[136,-58,.44,10],[-128,150,.46,7],[134,146,.5,-8]];
+const pals = [[[0,'#ffd9a0'],[1,'#ff9a5c']],[[0,'#ff9ac0'],[1,'#ffd3e2']],[[0,'#a99bff'],[1,'#e0dcff']],[[0,'#ff5a2a'],[1,'#ff9d6e']]].map((s, i) => being('pal' + i, s));
+const hero = being('heroMix', [[0,'#e0e0fe'],[.3,'#ecd2fd'],[.55,'#ffb3cf'],[.76,'#ff8a5c'],[1,'#ff6b22']]);
+const bye = being('byeMix', [[0,'#e0e0fe'],[.3,'#ecd2fd'],[.55,'#ffb3cf'],[.76,'#ff8a5c'],[1,'#ff6b22']], $('bye')); bye.look.id = 'look';
+/* Друзья выглядывают снизу и следят за едой */
+[0, 1, 2, 3, 4].forEach(i => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '-206 -102 412 204'); s.style.setProperty('--d', [.24, .12, 0, .12, .24][i] + 's'); $('peep').append(s); const x = being('peep' + i, [[[0,'#ffd9a0'],[1,'#ff9a5c']],[[0,'#a99bff'],[1,'#e0dcff']],[[0,'#e0e0fe'],[.3,'#ecd2fd'],[.55,'#ffb3cf'],[.76,'#ff8a5c'],[1,'#ff6b22']],[[0,'#ff9ac0'],[1,'#ffd3e2']],[[0,'#ff5a2a'],[1,'#ff9d6e']]][i], s); x.look.style.animationDelay = -.12 * i + 's'; });
+/* Места занятий вокруг знака и карточки ленты. Выбирает он концерт */
+const SPOT = [[-165,-152],[96,-218],[0,-152],[0,218],[160,-152],[0,152],[-165,152],[-96,-218],[163,152]], PICK = 8;
+const pills = SPOT.map(() => { const d = document.createElement('div'), s = document.createElement('span'); d.className = 'pill'; d.append(s); $('pills').append(d); return d; });
+const FEED = [8, 3, 5, 0, 2, 7], cards = FEED.map((_, i) => { const d = document.createElement('div'); d.className = 'card'; d.style.background = ['linear-gradient(170deg,#ff8a4d,#e2470f)','linear-gradient(170deg,#a08bf0,#6a50c4)','linear-gradient(170deg,#f284ac,#c23c72)'][i % 3]; $('deck').append(d); return d; });
+let flow = 0, flowT = 0;
+/* Сюда вставить настоящие ссылки. Пока пусто, кнопки показывают подсказку */
+const LINKS = { ios:'', android:'', other:'' };
+const lines = (el, a) => el.replaceChildren(...a.flatMap((x, i) => { const s = document.createElement('span'); s.append(...x.split('|').flatMap((y, j) => { const b = document.createElement('b'); b.textContent = y; return j ? [' ', b] : [b]; })); return i ? [' ', s] : [s]; }));
+const span = (p, a, b) => { const t = Math.min(1, Math.max(0, (p - a) / (b - a))); return t * t * (3 - 2 * t); };
+const mix = (a, b, t) => a + (b - a) * t;
+const set = (el, o) => { for (const k in o) el.setAttribute(k, o[k].toFixed(2)); };
+function put(el, x, y, size, s, o) { el.style.fontSize = size + 'px'; el.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${s})`; el.style.opacity = o; }
+const home = () => !$('home').hidden;
+function draw() {
+  if (!home()) return;
+  const W = $('pin').clientWidth, H = $('pin').clientHeight, tall = W <= H, box = $('about').getBoundingClientRect(), run = box.height - H;
+  const p = calm.matches ? 1 : aP, base = (tall ? Math.min(W * .32, H * .17) : Math.min(W * .17, H * .3)) / 100;
+  $('cap').style.opacity = 1 - span(p, .05, .14);
+  $('dusk').style.opacity = calm.matches ? .5 : (1 - .55 * Math.min(1, scrollY / H)) * (1 - span(p, .08, .3));
+  /* Слова слетаются в круг события, рядом встаёт «ты», круги сходятся в знак */
+  const R = tall ? Math.min(W * .2, H * .13) : Math.min(W * .12, H * .17), cx = W / 2, join = span(p, .66, .8), cy = H * mix(tall ? .38 : .39, tall ? .43 : .41, join);
+  const come = span(p, .4, .54), r = R * (tall ? mix(.76, 1, join) : 1), q = r * .77, d = mix(r * 3.4, r * 2.08, join) / 2, eye = span(p, .79, .86);
+  const bx = cx + d, br = r * span(p, .07, .24), ax = mix(-r * 1.2, cx - d, come);
+  words.forEach((el, i) => { const [x, y, z] = tall ? P[i].slice(3) : P[i], t = span(p, .08 + i * .02, .22 + i * .02); el.style.transform = `translate(${mix(x * W / 100, bx, t) - 50}px,${mix(y * H / 100, cy, t) - 50}px) rotate(${t * (i % 2 ? 50 : -50)}deg) scale(${base * z * (1 - t * .82)})`; el.style.opacity = 1 - span(t, .85, 1); });
+  set($('ca'), { cx: ax, cy, r }); set($('cb'), { cx: bx, cy, r: br });
+  set($('mix'), { x1: cx - d - r, y1: cy, x2: cx + d + r, y2: cy });
+  $('ha').style.opacity = span(p, .34, .46); $('ha').style.transform = `translate(${ax}px,${cy}px) scale(${r * .0262})`; $('hb').style.transform = `translate(${bx}px,${cy}px) scale(${br * .0262})`;
+  const h2 = (r + q) ** 2 - d * d, h = Math.sqrt(Math.max(0, h2)), k = r / (r + q);
+  if (come === 1 && h > q) { const tx = d - d * k, ty = h * k, f = n => n.toFixed(2); $('neck').setAttribute('d', `M${f(cx - tx)} ${f(cy - ty)}A${f(q)} ${f(q)} 0 0 0 ${f(cx + tx)} ${f(cy - ty)}L${f(cx + tx)} ${f(cy + ty)}A${f(q)} ${f(q)} 0 0 0 ${f(cx - tx)} ${f(cy + ty)}Z`); } else $('neck').setAttribute('d', '');
+  [['ea', ax + r * .31], ['eb', bx - r * .31]].forEach(([id, x]) => set($(id), { cx: x, cy: cy - r * .115, rx: r * .19 * Math.min(1, eye * 2), ry: r * .346 * eye }));
+  const lab = 1 - span(p, .75, .8);
+  put($('you'), ax, cy, r * .56, 1, lab); put($('one'), bx, cy + r * 1.5, r * .36, 1, Math.min(lab, span(p, .37, .43)));
+  /* Предмет сидит в круге и исчезает, когда круги сливаются в знак */
+  $('thing').style.transform = `translate(${bx - 50}px,${cy - 50}px) scale(${r * .0215 * mix(.6, 1, lab)})`; $('thing').style.opacity = Math.min(lab, span(p, .34, .4));
+  const s = span(p, .84, .92); $('say').style.opacity = s; $('say').style.transform = `translateY(${cy + r * 1.42 + (1 - s) * 30}px)`;
+}
+/* Одно и то же слово в круге и во фразе */
+function say(move) {
+  const t = T[lang], w = t.w[now], a = [];
+  const i1 = document.createElement('i'); i1.textContent = w; $('one').replaceChildren(i1); a.push(i1);
+  lines($('say'), [t.say, calm.matches ? t.all : t.and.replace('{}', w)]); $('say').setAttribute('aria-label', (t.say + ' ' + t.all).replace('|', ' '));
+  if (!calm.matches) for (const b of $('say').querySelectorAll('b')) if (b.textContent.endsWith(w)) { const pre = b.textContent.slice(0, -w.length), i2 = document.createElement('i'); i2.textContent = w; b.replaceChildren(pre, i2); a.push(i2); }
+  things.forEach((m, i) => m.classList.toggle('on', i === now)); if (move) a.push(things[now]);
+  if (move) for (const e of a) e.animate([{ transform:'translateY(.3em) scale(.7)', opacity:.25 }, { transform:'none', opacity:1 }], { duration:320, easing:'cubic-bezier(.2,1.4,.4,1)' });
+}
+setInterval(() => { const b = $('about').getBoundingClientRect(); if (!home() || calm.matches || document.hidden || b.bottom < 0 && !hold || b.top > 0) return; now = (now + 1) % T[lang].w.length; say(true); draw(); }, 1100);
+/* Пружинка: чуть перелетает и возвращается */
+const pop = t => t <= 0 ? 0 : t >= 1 ? 1 : 1 + 2.4 * (t - 1) ** 3 + 1.4 * (t - 1) ** 2;
+function show(el, o, dy, tall, H) { el.style.opacity = o; el.style.visibility = o ? 'visible' : 'hidden'; el.style.transform = tall ? `translateY(calc(${H + dy}px - 50%))` : `translateY(calc(-50% + ${dy}px))`; }
+function drawCan() {
+  if (!home()) return;
+  const W = $('pin2').clientWidth, H = $('pin2').clientHeight, tall = W <= H, box = $('can').getBoundingClientRect(); if (box.top > H || box.bottom < 0) return;
+  const p = cP, r = tall ? Math.min(W * .195, H * .132) : Math.min(W * .1, H * .172), u = r / 100, cx = tall ? W / 2 : W * .725, cy = tall ? H * .665 : H / 2, mid = H * .185;
+  const s4 = span(p, .38, .43), s1 = span(p, .42, .47), o1 = span(p, .685, .73), s2 = span(p, .72, .77), on = [.03, .12, .21];
+  show($('s4'), 1 - s4, -50 * s4, tall, mid); show($('s1'), s1 * (1 - o1), (1 - s1) * 50 - o1 * 50, tall, mid); show($('s2'), s2, (1 - s2) * 50, tall, mid);
+  [...$('s4').querySelectorAll('span')].forEach((e, i) => { const t = pop((p - on[i]) / .06); e.style.opacity = .16 + .84 * Math.min(1, t); e.style.transform = `scale(${.86 + .14 * t})`; });
+  $('tail').style.opacity = span(p, .26, .31);
+  /* Свайпы: карточка пролетает за спиной снизу вверх, глаза идут за ней. Потом лента идёт сама */
+  const sw = on.map(a => Math.min(1, Math.max(0, (p - a + .015) / .095))), live = sw.findIndex(t => t > 0 && t < 1), act = flowT ? 3 + flow % 3 : live, t = flowT || (live < 0 ? 0 : sw[live]), top = tall ? H * .36 : 0;
+  const y0 = H + 130 * u, y1 = top - 130 * u, cardY = mix(y0, y1, t), fly = Math.min(1, t * 7, (1 - t) * 7) * (act < 0 ? 0 : 1);
+  cards.forEach((c, i) => { c.style.visibility = i === act && s4 < 1 ? 'visible' : 'hidden'; if (i === act) { c.style.opacity = 1 - s4; c.style.transform = `translate(${cx}px,${cardY - top}px) rotate(${(i % 2 ? 5 : -5) * (1 - t)}deg) scale(${u})`; } });
+  /* Интересы: занятия высыпаются, знак щурится, перебирает взглядом и выбирает одно */
+  const pick = span(p, .595, .625), go = span(p, .62, .675), group = span(p, .71, .77), px = mix(SPOT[PICK][0], 0, go), py = mix(SPOT[PICK][1], tall ? -178 : -195, go), big = mix(1, 1.45, go);
+  pills.forEach((el, i) => { const a = pop((p - .435 - i * .006) / .035), me = i === PICK, [x, y] = me ? [px, py] : SPOT[i], q = me ? 1 : 1 - span(p, .6, .645); el.style.opacity = Math.min(1, a * 2) * q; el.style.setProperty('--on', me ? pick : 0); el.style.color = me && pick > .5 ? '#111011' : '#fff'; el.style.transform = `translate(${cx + x * u * Math.min(1, a)}px,${cy + y * u * Math.min(1, a)}px) translate(-50%,-50%) scale(${u * Math.max(.01, a) * (me ? big + .14 * Math.sin(Math.PI * pick) : .7 + .3 * q)})`; });
+  const tour = [[0, 0], SPOT[0], SPOT[7], SPOT[4], SPOT[6], SPOT[3], SPOT[PICK]], k = Math.min(5.999, Math.max(0, (p - .475) / .115 * 6)), i0 = Math.floor(k), f = span(k - i0, .1, .7), think = span(p, .475, .5) * (1 - span(p, .59, .605));
+  const see = p > .59 ? [px, py] : [mix(tour[i0][0], tour[i0 + 1][0], f), mix(tour[i0][1], tour[i0 + 1][1], f)];
+  const gaze = (b, dx, dy, l, m) => { b.look.setAttribute('transform', `translate(${dx.toFixed(1)} ${dy.toFixed(1)})`); [l, m].forEach((v, i) => b.e[i].setAttribute('ry', (34.6 * v).toFixed(1))); };
+  const lim = v => Math.max(-1, Math.min(1, v)), gy = lim((cardY - cy) / (230 * u)) * fly, wide = 1 + .14 * Math.max(pick * (1 - group), fly * .6), sq = 1 - .62 * think;
+  gaze(hero, lim(see[0] / 170) * 20, gy * 34 + lim(see[1] / 170) * 26 * (fly ? 0 : 1), wide * sq, wide * (1 - .42 * think));
+  /* Друзья: такие же, но других цветов */
+  const hop = Math.sin(Math.PI * Math.min(1, Math.max(0, (p - .9) / .06))), hs = mix(1, .66, group), hy = 48 * group;
+  hero.g.setAttribute('transform', `translate(${cx} ${cy + (hy - 8 * fly * (1 - Math.abs(gy))) * u}) rotate(${(lim(see[0] / 170) * 3 * (1 - group)).toFixed(2)}) scale(${(u * hs * (1 + .05 * hop)).toFixed(4)})`);
+  pals.forEach((b, i) => { const [x, y, s, rot] = PALS[i], a = pop((p - .755 - i * .03) / .05), o = Math.min(1, a); b.g.style.visibility = a ? 'visible' : 'hidden'; b.g.setAttribute('transform', `translate(${cx + x * u * mix(1.7, 1, o)} ${cy + y * u * mix(1.5, 1, o) - Math.abs(hop) * 9 * u}) rotate(${mix(rot * 4, rot, o).toFixed(2)}) scale(${(u * s * Math.max(.01, a)).toFixed(4)})`); const up = span(p, .87, .91); gaze(b, mix(-Math.sign(x) * 24, -Math.sign(x) * 14, up), mix(y < 0 ? 14 : -14, -24, up), 1.05, 1.05); });
+  $('glow').style.transform = `translate(${cx}px,${cy + (hy - 8 * fly * (1 - Math.abs(gy))) * u}px) scale(${u * hs * 4.7},${u * hs * 2.62})`;
+}
+/* Пока открыт слайд со свайпом, лента идёт дальше сама */
+setInterval(() => { const b = $('can').getBoundingClientRect(), at = () => cP; if (!home() || calm.matches || document.hidden || flowT || at() < .335 || at() > .345 || b.bottom < 0) return; const t0 = performance.now(), step = n => { flowT = Math.min(1, (n - t0) / 1150); if (flowT === 1 || at() < .3 || at() > .43) { flowT = 0; flow++; } drawCan(); if (flowT) requestAnimationFrame(step); }; flowT = .001; requestAnimationFrame(step); }, 250);
+function measure() { say(); draw(); drawCan(); ask(); meal(); }
+function text() {
+  const t = T[lang], [a, c, d] = document.querySelectorAll('#hi span:first-child, #hi b'); document.documentElement.lang = lang;
+  [a, c, d].forEach((e, i) => e.textContent = t.hi[i]); $('lang').firstChild.textContent = t.other; $('lang').lastChild.textContent = t.short; $('lang').setAttribute('aria-label', t.other); document.title = t.title; $('lang').lang = lang === 'ru' ? 'kk' : 'ru';
+  lines($('cap'), t.cap); lines($('yum'), t.yum); lines($('lead'), t.lead); $('deal').textContent = t.deal; $('you').textContent = t.you; t.can.forEach((x, i) => $('s' + (i + 1)).textContent = x); $('tail').textContent = t.tail; lines($('end'), t.end); $('get').textContent = t.get; $('note').textContent = ''; pills.forEach((e, i) => e.firstChild.textContent = t.w[i]); cards.forEach((c, i) => { const w = t.w[FEED[i]]; c.textContent = w; c.style.fontSize = Math.min(38, 250 / w.length) + 'px'; }); measure();
+}
+$('lang').onclick = () => { lang = lang === 'ru' ? 'kk' : 'ru'; text(); };
+/* Финал: знак смотрит на курсор или на кнопку и радуется, когда её выбирают */
+const peek = (x, y) => $('look').style.transform = `translate(${x}px,${y}px)`, joy = on => bye.e.forEach(e => e.setAttribute('ry', on ? 13 : 34.6));
+peek(0, 22);
+$('fin').addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const b = $('bye').getBoundingClientRect(), c = v => Math.max(-1, Math.min(1, v)); peek(c((e.clientX - b.left - b.width / 2) / (innerWidth * .4)) * 24, c((e.clientY - b.top - b.height / 2) / (innerHeight * .4)) * 26); });
+$('fin').addEventListener('pointerleave', () => peek(0, 22));
+['pointerenter', 'focus'].forEach(k => $('get').addEventListener(k, () => { joy(true); if (!calm.matches) $('bye').animate([{ transform:'none' }, { transform:'translateY(-7%) rotate(-2deg)' }, { transform:'none' }], { duration:420, easing:'ease-out' }); }));
+['pointerleave', 'blur'].forEach(k => $('get').addEventListener(k, () => joy(false)));
+const ua = navigator.userAgent, shop = /android/i.test(ua) ? 'android' : /iphone|ipad|ipod/i.test(ua) ? 'ios' : 'other';
+[['get', LINKS[shop], 'note']].forEach(([id, url, n]) => { if (url) $(id).href = url; else $(id).onclick = e => { e.preventDefault(); $(n).textContent = T[lang].note; }; });
+$('logo').onclick = () => { if (home()) scrollTo(0, 0); };
+
+/* Темп. Прокрутка только выбирает сцену, а играет она сама: SCENE = [где в прокрутке начинается, докуда играет, доля в секунду] */
+/* Рассказ заканчивается на 72% прокрутки, дальше фраза просто стоит. Если её проскочили, экран ждёт, пока её прочитают: hold */
+let last = 0, busy = 0, hold = 0, read = 0, lastY = 0;
+const READ = 1.6;
+const where = id => { const b = $(id).getBoundingClientRect(), H = innerHeight; return { raw:Math.min(1, Math.max(0, -b.top / (b.height - H))), before:b.top > H * .35, off:b.top >= H || b.bottom <= 0 }; };
+const story = () => { const w = where('about'); w.raw = Math.min(1, w.raw / .72); return w; };
+function free(now) {
+  const pin = $('pin'), H = innerHeight; hold = 0; if (now) return pin.classList.remove('hold');
+  pin.animate([{ transform:'none' }, { transform:`translateY(${-Math.min(H, H - $('about').getBoundingClientRect().bottom)}px)` }], { duration:600, easing:'cubic-bezier(.5,0,.3,1)' }).onfinish = () => { if (!hold) pin.classList.remove('hold'); };
+}
+const aim = w => { let k = 0; SCENE.forEach((s, i) => { if (w.raw >= s[0]) k = i; }); return !SLOW ? w.raw : w.before ? 0 : SCENE[k][1]; };
+function jump() { if (hold) free(true); aP = story().raw; lastY = scrollY; if (aP === 1) read = READ; cP = aim(where('can')); cV = 0; }
+function tick(n) {
+  if (!home()) { busy = 0; return; }
+  const dt = Math.min(.05, Math.max(.001, (n - last) / 1000)), a = story(), c = where('can'), past = $('about').getBoundingClientRect().bottom < innerHeight - 1, near = $('can').getBoundingClientRect().bottom > innerHeight; last = n; busy = 0;
+  if (aP > .92 && (hold || !a.off)) read += dt;
+  if (hold) { if (!past) free(true); else if (read >= READ || !near) free(); }
+  else if (SLOW && !calm.matches && past && near && !a.off && scrollY > lastY && read < READ) { hold = 1; $('pin').getAnimations().forEach(x => x.cancel()); $('pin').classList.add('hold'); }
+  lastY = scrollY; const to = hold ? 0 : aim(c);
+  const da = a.raw - aP; if (!SLOW || a.off && !hold || calm.matches || Math.abs(da) < .0004) aP = a.raw; else aP += Math.max(-.4, Math.min(hold ? .32 : .2, da * 5)) * dt;
+  const dc = to - cP; if (!SLOW || c.off || calm.matches || Math.abs(dc) < .0006) { cP = to; cV = 0; } else {
+    const now = SCENE.findIndex(s => cP < s[1] - .0006), rate = SCENE[now < 0 ? 2 : now][2], behind = SCENE.filter(s => s[1] > cP + .0006 && s[1] < to - .0006).length;
+    const want = dc > 0 ? Math.min(rate * (1 + .6 * behind), dc * 6 + .004) : Math.max(-.32, dc * 6 - .004); cV += (want - cV) * Math.min(1, dt * 9); cP = dc > 0 ? Math.min(to, cP + Math.max(0, cV) * dt) : Math.max(to, cP + Math.min(0, cV) * dt); }
+  draw(); drawCan(); if (aP !== a.raw || cP !== to || hold || read < READ && aP > .92 && !a.off) busy = requestAnimationFrame(tick);
+}
+/* Блок про еду: прокрутка выбирает сцену, но подводка стоит не меньше LEAD мс, чтобы её успели прочитать */
+const LEAD = 2800; let leadAt = 0, leadT = 0;
+function meal() {
+  if (!home()) return; const el = $('eat'), b = el.getBoundingClientRect(), H = innerHeight, s = el.dataset.s, raw = -b.top / (b.height - H); clearTimeout(leadT);
+  if (b.top >= H) { el.dataset.s = ''; return; } if (b.top > H * .45) return;
+  if (b.bottom < H * .8) { el.dataset.s = 'b'; return; }
+  if (raw < .42) { if (s !== 'a') { el.dataset.s = 'a'; leadAt = performance.now(); } return; }
+  if (s === 'b') return; if (!s && !calm.matches) { el.dataset.s = 'a'; leadAt = performance.now(); }
+  const left = calm.matches ? 0 : LEAD - (performance.now() - leadAt); if (left > 0) leadT = setTimeout(meal, left); else el.dataset.s = 'b';
+}
+addEventListener('scroll', meal, { passive:true });
+const ask = () => { if (!busy) { last = performance.now(); busy = requestAnimationFrame(tick); } };
+addEventListener('scroll', ask, { passive:true }); addEventListener('resize', measure); document.fonts.ready.then(measure); calm.addEventListener('change', text);
+text(); jump(); measure();
+}
+</script>
+</body>
+</html>
