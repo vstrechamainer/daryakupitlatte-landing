@@ -36,11 +36,15 @@ def fan(r):
 FANS={f'fan{i}':fan(r) for i,r in enumerate((176,264,352,440))}
 def arcs():
     o=''
-    for i,x in enumerate((240,328,416,504)):
-        o+=f'<g transform="translate({x} 450)"><g class="wave w{i}"><use href="#fan{i}"/></g></g><g transform="translate({1600-x} 450) scale(-1 1)"><g class="wave w{i}"><use href="#fan{i}"/></g></g>'
+    for side in 'lr':
+        o+=f'<g class="{side}">'
+        for i,x in enumerate((240,328,416,504)):
+            t=f'translate({x} 450)' if side=='l' else f'translate({1600-x} 450) scale(-1 1)'
+            o+=f'<g transform="{t}"><g class="wave w{i}"><use href="#fan{i}"/></g></g>'
+        o+='</g>'
     return o
 rig_truck=truck('yellow','red',sp)
-rig_load=f'<g transform="translate(196 170)">{parcel(150,104,44,"red","pink","pink",BG,False)}</g><g transform="translate(236 78) rotate(-4)">{parcel(104,78,32,"pink","red","pink",BG,False)}</g>'
+rig_load=f'<g transform="translate(196 170)">{parcel(150,104,44,"red","pink","pink",BG,False)}</g><g transform="translate(236 78) rotate(-4)">{parcel(104,78,32,"blue","navy","blue",BG,False)}</g>'
 def cat(load=None): return f'<g class="tail">{T["tail"]}</g>{T["far"]}<g class="load">{load or T["load"]}</g>{T["body"]}<g class="head">{T["head"]}</g>'
 rig=f'<svg class="rig" viewBox="-8 -8 740 742" role="img" aria-label="Тигр-курьер едет на крыше фуры"><g class="drive"><g transform="translate(0 730)">{rig_truck}</g><g transform="translate(4 12) scale(.72)">{cat(rig_load)}</g></g></svg>'
 face=f'<svg class="face" viewBox="362 66 360 350" aria-hidden="true">{T["head"]}</svg>'
